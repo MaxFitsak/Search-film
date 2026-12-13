@@ -1,0 +1,90 @@
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.search-btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  background-color: #ff5500;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-btn:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.movie-card {
+  display: flex;
+  gap: 24px;
+  background: #f9f9f9;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.movie-poster {
+  width: 240px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.movie-details h2 {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.movie-details p {
+  margin: 8px 0;
+  line-height: 1.5;
+  color: #333;
+}
+
+.movie-plot {
+  margin-top: 14px !important;
+  padding-top: 12px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.status-msg {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-top: 20px;
+}
+
+.status-msg.error {
+  color: #d93025;
+}
+
+@media (max-width: 600px) {
+  .movie-card {
+    flex-direction: column;
+    align-items: center;
+  }
+}
